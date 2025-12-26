@@ -1,0 +1,83 @@
+2025-07-30 20:27:53,359 - INFO - Loaded 13 accounts from file
+2025-07-30 20:28:15,426 - INFO - Processing account 1: viphath+0020@yandex.com
+2025-07-30 20:28:15,427 - INFO - ====== WebDriver manager ======
+2025-07-30 20:28:16,658 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-30 20:28:16,850 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-30 20:28:17,042 - INFO - Driver [C:\Users\Phang Viphath\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-30 20:28:20,089 - INFO - Generated 2FA code: 607335
+2025-07-30 20:28:37,599 - ERROR - Content sharing error: Message: element click intercepted: Element <span class="x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x4zkp8e x676frb x1nxh6w3 x1sibtaa x1s688f xi81zsa" dir="auto">...</span> is not clickable at point (247, 628). Other element would receive the click: <div class="__fb-light-mode x1qjc9v5 x9f619 x78zum5 xdt5ytf xl56j7k x1c4vz4f xg6iff7">...</div>
+  (Session info: chrome=138.0.7204.170)
+Stacktrace:
+	GetHandleVerifier [0x0x34ba83+63395]
+	GetHandleVerifier [0x0x34bac4+63460]
+	(No symbol) [0x0x192113]
+	(No symbol) [0x0x1e0ba0]
+	(No symbol) [0x0x1def5a]
+	(No symbol) [0x0x1dcab7]
+	(No symbol) [0x0x1dbd6d]
+	(No symbol) [0x0x1d0515]
+	(No symbol) [0x0x1ff3ac]
+	(No symbol) [0x0x1cffa4]
+	(No symbol) [0x0x1ff624]
+	(No symbol) [0x0x2207ba]
+	(No symbol) [0x0x1ff1a6]
+	(No symbol) [0x0x1ce7b2]
+	(No symbol) [0x0x1cf654]
+	GetHandleVerifier [0x0x5c8883+2672035]
+	GetHandleVerifier [0x0x5c3cba+2652634]
+	GetHandleVerifier [0x0x372bca+223466]
+	GetHandleVerifier [0x0x362cb8+158168]
+	GetHandleVerifier [0x0x36978d+185517]
+	GetHandleVerifier [0x0x353b78+96408]
+	GetHandleVerifier [0x0x353d02+96802]
+	GetHandleVerifier [0x0x33e90a+9770]
+	BaseThreadInitThunk [0x0x75f85d49+25]
+	RtlInitializeExceptionChain [0x0x776bd1ab+107]
+	RtlGetAppContainerNamedObjectPath [0x0x776bd131+561]
+	(No symbol) [0x0]
+
+2025-07-30 20:28:37,613 - INFO - Saved cookies for viphath+0020@yandex.com
+2025-07-30 20:28:39,927 - INFO - Processing account 2: viphath+0021@yandex.com
+2025-07-30 20:28:39,927 - INFO - ====== WebDriver manager ======
+2025-07-30 20:28:41,457 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-30 20:28:41,661 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-30 20:28:41,920 - INFO - Driver [C:\Users\Phang Viphath\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-30 20:28:49,698 - INFO - Generated 2FA code: 961669
+2025-07-30 20:29:05,977 - ERROR - Content sharing error: Message: element click intercepted: Element <span class="x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x4zkp8e x676frb x1nxh6w3 x1sibtaa x1s688f xi81zsa" dir="auto">...</span> is not clickable at point (247, 628). Other element would receive the click: <div class="__fb-light-mode x1qjc9v5 x9f619 x78zum5 xdt5ytf xl56j7k x1c4vz4f xg6iff7">...</div>
+  (Session info: chrome=138.0.7204.170)
+Stacktrace:
+	GetHandleVerifier [0x0x34ba83+63395]
+	GetHandleVerifier [0x0x34bac4+63460]
+	(No symbol) [0x0x192113]
+	(No symbol) [0x0x1e0ba0]
+	(No symbol) [0x0x1def5a]
+	(No symbol) [0x0x1dcab7]
+	(No symbol) [0x0x1dbd6d]
+	(No symbol) [0x0x1d0515]
+	(No symbol) [0x0x1ff3ac]
+	(No symbol) [0x0x1cffa4]
+	(No symbol) [0x0x1ff624]
+	(No symbol) [0x0x2207ba]
+	(No symbol) [0x0x1ff1a6]
+	(No symbol) [0x0x1ce7b2]
+	(No symbol) [0x0x1cf654]
+	GetHandleVerifier [0x0x5c8883+2672035]
+	GetHandleVerifier [0x0x5c3cba+2652634]
+	GetHandleVerifier [0x0x372bca+223466]
+	GetHandleVerifier [0x0x362cb8+158168]
+	GetHandleVerifier [0x0x36978d+185517]
+	GetHandleVerifier [0x0x353b78+96408]
+	GetHandleVerifier [0x0x353d02+96802]
+	GetHandleVerifier [0x0x33e90a+9770]
+	BaseThreadInitThunk [0x0x75f85d49+25]
+	RtlInitializeExceptionChain [0x0x776bd1ab+107]
+	RtlGetAppContainerNamedObjectPath [0x0x776bd131+561]
+	(No symbol) [0x0]
+
+2025-07-30 20:29:05,997 - INFO - Saved cookies for viphath+0021@yandex.com
+2025-07-30 20:29:08,211 - INFO - Processing account 3: viphath+0022@yandex.com
+2025-07-30 20:29:08,211 - INFO - ====== WebDriver manager ======
+2025-07-30 20:29:09,772 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-30 20:29:09,941 - INFO - Get LATEST chromedriver version for google-chrome
+2025-07-30 20:29:10,126 - INFO - Driver [C:\Users\Phang Viphath\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-07-30 20:29:17,866 - INFO - Generated 2FA code: 579874
